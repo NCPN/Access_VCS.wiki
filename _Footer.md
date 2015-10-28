@@ -1,3 +1,1 @@
-***
-
-*[Disclaimer](https://github.com/NCPN/invasives_rpts/wiki/Disclaimer)*
+A product of [NCPN Data Management](http://science.nature.nps.gov/im/units/ncpn/datamanagement.cfm).
